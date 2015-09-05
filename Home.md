@@ -1,1 +1,1 @@
-Welcome to the userbin-ruby wiki!
+Welcome to the castle-ruby wiki!
